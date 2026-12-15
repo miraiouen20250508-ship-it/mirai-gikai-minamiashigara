@@ -1,0 +1,1933 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "令和8年は定例会4回と臨時会1回の計5会期。第1回定例会（2月17日～3月24日）で過去最大規模の令和8年度当初予算（一般会計207億5,200万円、10.3％増）を可決し、清掃工場解体と新可燃ごみ処理施設への移行、子育て支援（乳児等通園支援）の制度整備が年度の柱となった。5月臨時会で副議長交代など新体制を決め、第2回定例会（6月）では特別市法制化反対の意見書を全会一致で可決。第3回定例会（9月4日～10月1日）では令和7年度決算9件を認定し、非核三原則堅持の意見書が賛成8・反対6と最も分かれた。第4回定例会（11月30日～12月11日）は給与・報酬関係条例や補正予算等を審議したが、採決結果は2026年12月15日時点で公表待ち。否決・不認定となった議案は確認範囲ではなかった（予算特別委員会での一般会計修正案の否決を除く）。\n代表質問は第1回定例会で7人、一般質問は第2〜4回定例会で延べ36人です。議員ごとの賛否はみなみあしがら議会だよりに公式公表されているため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。質問・答弁要旨は議会だよりPDFの抽出で正確に確認できなかったため、通告項目のみを掲載しています。",
+  "sessions": [
+    {
+      "id": "2026-02-regular1",
+      "name": "令和8年第1回定例会",
+      "type": "定例会",
+      "startDate": "2026-02-17",
+      "endDate": "2026-03-24",
+      "status": "held",
+      "overview": "36日間の会期。市長提出議案29件と委員会提出議案2件を審議し、令和8年度当初予算（一般会計207億5,200万円、10.3％増、全会計341億2,300万円で過去最大）を原案どおり可決。特定乳児等通園支援の基準条例制定、清掃工場解体工事契約、委員会オンライン開催を可能にする条例改正等も可決。予算特別委員会では一般会計修正案が賛成少数で否決された。",
+      "notes": "審議結果・議員別賛否は議会だより227号（令和8年6月1日発行）で確認。会議録も公表済み。 質問は通告項目を掲載（代表質問のみ（一般質問表なし）、7人）。質問・答弁要旨は議会だよりPDFの抽出で正確に確認できなかったため省略しています。",
+      "bills": [
+        {
+          "id": "2026-02-regular1-1",
+          "number": "議案第1号",
+          "title": "専決処分の承認について（令和7年度南足柄市一般会計補正予算（専決第2号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-2",
+          "number": "議案第2号",
+          "title": "専決処分の承認について（令和7年度南足柄市一般会計補正予算（専決第3号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-3",
+          "number": "議案第3号",
+          "title": "専決処分の承認について（令和7年度南足柄市水道事業会計補正予算（専決第1号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-4",
+          "number": "議案第4号",
+          "title": "専決処分の承認について（令和7年度南足柄市一般会計補正予算（専決第4号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-5",
+          "number": "議案第5号",
+          "title": "南足柄市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "子ども・子育て支援法改正に伴い、特定乳児等通園支援事業の設備及び運営に関する基準を条例で定めるため新たに制定する。",
+          "discussion": "総務福祉常任委員会（2月20日審査）は内容を適正と認め原案可決すべきものと決定。本会議も賛成全員で可決（会議録・議会だより227号）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-6",
+          "number": "議案第6号",
+          "title": "南足柄市行政手続条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "行政手続法改正に伴う不利益処分の聴聞等の公示送達の方法などに関する改正（議会だより要旨の範囲）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-7",
+          "number": "議案第7号",
+          "title": "南足柄市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "予防接種法改正による予防接種事務デジタル化に伴い、個人番号を利用できる事務に任意予防接種の接種費用助成事務を加える。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-8",
+          "number": "議案第8号",
+          "title": "南足柄市非常勤の特別職の職員の報酬及び費用弁償に関する条例及び南足柄市消防団条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-9",
+          "number": "議案第9号",
+          "title": "南足柄市職員の給与に関する条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-10",
+          "number": "議案第10号",
+          "title": "南足柄市保育所条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "市立南足柄保育園で乳児等通園支援事業を実施し、費用を徴収するための改正。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-11",
+          "number": "議案第11号",
+          "title": "南足柄市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-12",
+          "number": "議案第12号",
+          "title": "南足柄市国民健康保険税条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成13・反対1",
+          "summary": "国民健康保険税の税率等を改める改正。子ども・子育て支援納付金に係る課税額が他の国民健康保険税額と合算されること等が議会だよりに示されている。",
+          "discussion": "議員別賛否で反対1人が確認できる。反対理由の討論詳細は今回確認した議会だより要旨の範囲では特定できなかったため推測しない。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-13",
+          "number": "議案第13号",
+          "title": "南足柄市給水条例及び南足柄市下水道条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "災害その他非常の場合に管理者等以外の者が給水装置工事・排水設備工事を行えるようにし、排水設備工事責任技術者登録廃止に伴い手数料を廃止する。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-14",
+          "number": "議案第14号",
+          "title": "令和8年度南足柄市清掃工場解体工事の工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "足柄上地域の新可燃ごみ処理施設建設に向けた清掃工場解体工事の請負契約締結。令和8年度当初予算にも清掃工場解体事業7億9,210万6千円が計上された（議会だより227号）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-15",
+          "number": "議案第15号",
+          "title": "動産の取得について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-16",
+          "number": "議案第16号",
+          "title": "令和7年度南足柄市一般会計補正予算（第6号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成11・反対3",
+          "summary": "国補助金を活用し市道千津島・苅野線埋蔵文化財発掘調査の令和8年度予定事業費を前倒し計上し、ふるさと寄附金を原資に財政調整基金等へ積み立てる等の補正。補正後の一般会計総額は223億8,524万1千円（議会だより）。",
+          "discussion": "総務福祉常任委員会は原案可決すべきものと決定したが、本会議では反対3人。意見の分かれは議員別賛否で確認できる。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-17",
+          "number": "議案第17号",
+          "title": "令和7年度南足柄市介護保険事業特別会計補正予算（第3号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-18",
+          "number": "議案第18号",
+          "title": "令和8年度南足柄市一般会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "一般会計207億5,200万円、前年度比10.3％増（19億3,100万円増）。全会計総額341億2,300万円（9.1％増）で、公式予算概要は過去最大としている。清掃工場解体、体育センター・学校体育館のエアコン、学校照明LED化、こどもの居場所整備等を計上。",
+          "discussion": "予算特別委員会では一般会計予算に対する修正案（市道千津島・苅野線関係経費を削る趣旨が議会だよりで確認できる）が提出されたが賛成少数で否決され、原案可決すべきものと決定。本会議では賛成全員で可決。代表質問では千津島・苅野線の排水路設計・概略事業費約52億2,000万円との関係、令和9年度着工見通し等が問われ、市側は県協議後に着工を目指すと答弁した（会議録）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-19",
+          "number": "議案第19号",
+          "title": "令和8年度南足柄市国民健康保険事業特別会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成12・反対2",
+          "summary": "令和8年度国民健康保険事業特別会計当初予算 40億円（0.4％増）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-20",
+          "number": "議案第20号",
+          "title": "令和8年度南足柄市訪問看護ステーション事業特別会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "令和8年度訪問看護ステーション事業特別会計当初予算 1億1,600万円（9.4％増）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-21",
+          "number": "議案第21号",
+          "title": "令和8年度南足柄市介護保険事業特別会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "令和8年度介護保険事業特別会計当初予算 45億600万円（3.0％増）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-22",
+          "number": "議案第22号",
+          "title": "令和8年度南足柄市通所介護事業特別会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "令和8年度通所介護事業特別会計当初予算 3,500万円（増減なし）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-23",
+          "number": "議案第23号",
+          "title": "令和8年度南足柄市後期高齢者医療事業特別会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "令和8年度後期高齢者医療事業特別会計当初予算 11億円（18.3％増）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-24",
+          "number": "議案第24号",
+          "title": "令和8年度南足柄市教育基金事業特別会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "令和8年度教育基金事業特別会計当初予算 2,500万円（3.8％減）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-25",
+          "number": "議案第25号",
+          "title": "令和8年度南足柄市水道事業会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成13・反対1",
+          "summary": "令和8年度水道事業会計当初予算 13億7,700万円（17.6％増）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-26",
+          "number": "議案第26号",
+          "title": "令和8年度南足柄市公共下水道事業会計予算について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成13・反対1",
+          "summary": "令和8年度公共下水道事業会計当初予算 22億1,200万円（21.3％増）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-27",
+          "number": "議案第27号",
+          "title": "南足柄市消防団員等公務災害補償条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-28",
+          "number": "議案第28号",
+          "title": "令和7年度南足柄市国民健康保険事業特別会計補正予算（第3号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-29",
+          "number": "議案第29号",
+          "title": "令和7年度南足柄市後期高齢者医療事業特別会計補正予算（第2号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-30",
+          "number": "委員会提出議案第1号",
+          "title": "南足柄市議会委員会条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "委員が公務・疾病・育児・看護・介護・配偶者出産補助等のやむを得ない事由で参集困難な場合にオンラインで委員会を開催できるようにする改正。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-31",
+          "number": "委員会提出議案第2号",
+          "title": "南足柄市議会会議規則の一部を改正する規則について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "事実上婚姻関係と同様の事情にある人の出産補助も欠席事由に加える等の改正。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-32",
+          "number": "選挙",
+          "title": "箱根町外二カ市組合議会議員の選挙について",
+          "result": "選挙",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-33",
+          "number": "選挙",
+          "title": "南足柄市山北町開成町一部事務組合議会議員の選挙について",
+          "result": "選挙",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+        },
+        {
+          "id": "2026-02-regular1-34",
+          "number": "報告第1号",
+          "title": "専決処分の報告について（保険による損害賠償及び50万円以下の和解）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-35",
+          "number": "報告第2号",
+          "title": "専決処分の報告について（保険による損害賠償及び50万円以下の和解）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-36",
+          "number": "議会報告第1号",
+          "title": "監査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-37",
+          "number": "議会報告第2号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-38",
+          "number": "議会報告第3号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-39",
+          "number": "議会報告第4号",
+          "title": "令和8年度大雄山駅前開発株式会社の事業計画について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-40",
+          "number": "議会報告第5号",
+          "title": "総務福祉常任委員会付託議案審査報告書",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-41",
+          "number": "議会報告第6号",
+          "title": "都市教育常任委員会付託議案審査報告書",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-42",
+          "number": "議会報告第7号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        },
+        {
+          "id": "2026-02-regular1-43",
+          "number": "議会報告第8号",
+          "title": "予算特別委員会付託議案審査報告書",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "綱島麻実",
+          "faction": "共創の風",
+          "kind": "代表質問",
+          "topic": "子どもたちの新たな居場所づくりについて／協議体について／子育て世帯訪問支援事業について／妊娠、出産、産後のケアを一貫してサポートする拠点施設の開設について／（仮称）子どもの権利条例の制定に向けた取組について／体育センターグラウンドにおけるボールの飛び出しの防止のための対策について／中学生の部活動の地域展開について／（仮称）南足柄市農業塾について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/204124/1-20260226131838.pdf"
+        },
+        {
+          "member": "臼井忠欣",
+          "faction": "公明党",
+          "kind": "代表質問",
+          "topic": "移動式エアコンの設置について／最重要課題である定住促進と人口増について／今後の代替交通手段について／防犯カメラについて／子育て世帯訪問支援事業について／（仮称）子どもの権利条例の制定に向けた取組について／電子図書館の整備について／認知症の方やそのご家族などへの支援の充実について／40歳未満の末期がん患者の方への新たな補助について／個別避難計画の作成について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/204124/1-20260226131838.pdf"
+        },
+        {
+          "member": "角野圭子",
+          "faction": "愛郷倶楽部",
+          "kind": "代表質問",
+          "topic": "定住促進と人口増に向けた施策の成果の検証について／将来世代への負担を見据えた事業の優先順位付けの考え方について／健全財政について／探究的な学びの取組の推進について／道路ネットワーク環境の整備について／子育て世帯訪問支援事業について／脱炭素のための各種補助制度の効果検証について／農業の担い手の確保について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/204124/1-20260226131838.pdf"
+        },
+        {
+          "member": "柏木實",
+          "faction": "あしがら山河",
+          "kind": "代表質問",
+          "topic": "企業誘致について／自治会公民館の整備に係る補助金について／古着のリユースについて／舗装維持管理計画の進捗状況と側溝の整備について／支障木の撤去について／ボランティア団体が自治会、企業等と連携する取組について／通いの場やフレイル予防教室に係る今後の取組について／未病改善対策の取組について／40歳未満の末期がん患者の在宅サービスについて／防災資機材の充足について／消防団の待機宿舎について／企業等の農業参入について／有害鳥獣の捕獲奨励金について／富士・足柄道路トンネル建設促進期成同盟会について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/204124/1-20260226131838.pdf"
+        },
+        {
+          "member": "池田真一",
+          "faction": "あしがらクラブ",
+          "kind": "代表質問",
+          "topic": "防災力の強化と充実について／予算の調製について／結婚新生活移住支援補助事業の拡充について／福祉まるごと相談室について／子育て世帯訪問支援事業について／上水道事業における基幹管路の耐震化について／新しい認知症観の取組について／実践的な形での市総合防災訓練の実施について／個別避難計画について／企業等農業参入促進事業について／（仮称）南足柄市農業塾について／富士・足柄道路トンネル建設促進期成同盟会について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/204124/1-20260226131838.pdf"
+        },
+        {
+          "member": "高田三郎",
+          "faction": "無会派",
+          "kind": "代表質問",
+          "topic": "加齢性難聴への対応について／自治会への支援について／当初予算について（老人クラブ等助成事業について）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/204124/1-20260226131838.pdf"
+        },
+        {
+          "member": "高木吉勝",
+          "faction": "無会派",
+          "kind": "代表質問",
+          "topic": "ICT機器を活用した「探究的な学び」の取組について／安定性と成長性を重視した企業の誘致について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/204124/1-20260226131838.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+      ]
+    },
+    {
+      "id": "2026-05-extra1",
+      "name": "令和8年第1回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-05-14",
+      "endDate": "2026-05-14",
+      "status": "held",
+      "overview": "1日間の会期。専決処分2件の承認と介護保険条例改正をいずれも賛成全員で可決・承認し、副議長に加藤直己議員を選出するなど新しい議会体制を決めた。",
+      "notes": "審議結果は議会だより228号（令和8年9月1日発行）の議案等審議結果表で確認。選任2件は提出案件一覧と議会だより227号の体制報道に基づく。",
+      "bills": [
+        {
+          "id": "2026-05-extra1-1",
+          "number": "議案第30号",
+          "title": "専決処分の承認について（南足柄市市税条例の一部を改正する条例）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "地方税法等改正に伴う市税条例改正の専決処分承認。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-05-extra1-2",
+          "number": "議案第31号",
+          "title": "専決処分の承認について（南足柄市国民健康保険税条例の一部を改正する条例）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-05-extra1-3",
+          "number": "議案第32号",
+          "title": "南足柄市介護保険条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "介護保険法施行令改正に伴う介護保険料減額に係る改正（議会だより227号要旨）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-05-extra1-4",
+          "number": "選任",
+          "title": "議会運営委員の選任について",
+          "result": "選任",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09138.html"
+        },
+        {
+          "id": "2026-05-extra1-5",
+          "number": "選任",
+          "title": "常任委員の選任について",
+          "result": "選任",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09138.html"
+        },
+        {
+          "id": "2026-05-extra1-6",
+          "number": "選挙",
+          "title": "副議長の選挙について",
+          "result": "選挙",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-05-extra1-7",
+          "number": "選挙",
+          "title": "足柄上衛生組合議会議員の補欠選挙について",
+          "result": "選挙",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-05-extra1-8",
+          "number": "議会報告第9号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09138.html"
+        },
+        {
+          "id": "2026-05-extra1-9",
+          "number": "議会報告第10号",
+          "title": "中期財政計画（令和8年度～令和12年度）について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09138.html"
+        },
+        {
+          "id": "2026-05-extra1-10",
+          "number": "議会報告第11号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09138.html"
+        },
+        {
+          "id": "2026-05-extra1-11",
+          "number": "議会報告第12号",
+          "title": "令和6年度財務書類について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09138.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09138.html"
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年第2回定例会",
+      "type": "定例会",
+      "startDate": "2026-06-12",
+      "endDate": "2026-06-25",
+      "status": "held",
+      "overview": "14日間の会期。市長提出議案10件と意見書3件を審議し全て可決・同意。生活保護扶助等の補正予算、小学校トイレ快適化工事契約、特別市法制化反対の意見書2件と公共施設等適正管理推進事業債延長を求める意見書が柱。陳情4件はいずれも趣旨了承。",
+      "notes": "審議結果・議員別賛否・陳情審査結果は議会だより228号で確認。 質問は通告項目を掲載（一般質問、14人）。質問・答弁要旨は議会だよりPDFの抽出で正確に確認できなかったため省略しています。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "議案第33号",
+          "title": "市長等の損害賠償責任の一部を免責する条例及び南足柄市水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "議案第34号",
+          "title": "南足柄市印鑑条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "個人番号カード用利用者証明書等で印鑑登録証明書交付申請ができるようにする等の改正。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "議案第35号",
+          "title": "南足柄市火入れに関する条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "林野火災注意報・警報制度創設に伴い火入れ許可条件等を改める。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "議案第36号",
+          "title": "南足柄市消防団員等公務災害補償条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "議案第37号",
+          "title": "令和8年度南足柄市立小学校2校のトイレ快適化工事の工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "議案第38号",
+          "title": "動産の取得について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "議案第39号",
+          "title": "令和8年度南足柄市一般会計補正予算（第1号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "生活保護費追加給付、第50回足柄金太郎まつり開催支援等を計上し、大雄山駅前開発株式会社運営資金等借入に対する損失補償の債務負担行為を追加。補正後の一般会計総額は208億1,512万8千円（議会だより228号）。",
+          "discussion": "総務福祉常任委員会（6月19日審査）は原案可決すべきものと決定し、本会議も賛成全員で可決。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "議案第40号",
+          "title": "令和8年度南足柄市介護保険事業特別会計補正予算（第1号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "議案第41号",
+          "title": "令和8年度南足柄市水道事業会計補正予算（第1号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "議案第42号",
+          "title": "南足柄市監査委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員（除斥1人あり）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "報告第3号",
+          "title": "令和7年度南足柄市一般会計繰越明許費繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "報告第4号",
+          "title": "令和7年度南足柄市水道事業会計予算繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "報告第5号",
+          "title": "令和7年度南足柄市公共下水道事業会計予算繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "報告第6号",
+          "title": "南足柄市国民保護計画の変更について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "報告第7号",
+          "title": "南足柄市新型インフルエンザ等対策行動計画の変更について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-16",
+          "number": "議会報告第13号",
+          "title": "監査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-17",
+          "number": "議会報告第14号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-18",
+          "number": "議会報告第15号",
+          "title": "令和7年度大雄山駅前開発株式会社の決算について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-19",
+          "number": "議会報告第16号",
+          "title": "総務福祉常任委員会付託議案審査報告書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-20",
+          "number": "議会報告第17号",
+          "title": "総務福祉常任委員会付託陳情審査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-21",
+          "number": "議会報告第18号",
+          "title": "都市教育常任委員会付託陳情審査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-22",
+          "number": "議会報告第19号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        },
+        {
+          "id": "2026-06-regular2-23",
+          "number": "陳情第1号",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情",
+          "result": "趣旨了承",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-24",
+          "number": "陳情第2号",
+          "title": "豊かな学びの実現に向けた教職員定数改善及び教育予算増額を図るための2027年度政府予算に係る意見書提出を求める陳情",
+          "result": "趣旨了承",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-25",
+          "number": "陳情第3号",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "趣旨了承",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-26",
+          "number": "陳情第4号",
+          "title": "「中東情勢による建設資材の供給不足、価格高騰の影響を受けた中小零細企業への支援を国に求める意見書」提出を求める陳情",
+          "result": "趣旨了承",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-27",
+          "number": "意見書案第1号",
+          "title": "公共施設等適正管理推進事業債の期間延長等を求める意見書",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "令和8年度までの時限措置である公共施設等適正管理推進事業債の期間延長と除却事業への交付税措置等を国に求める。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-28",
+          "number": "意見書案第2号",
+          "title": "特別市の法制化反対を求める意見書",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "横浜・川崎・相模原の特別市法制化は税財源集中や県の広域調整機能低下を招くとして反対し、国に法制化しないよう求める。",
+          "discussion": "意見書文面で、特別市制度自体への反対理由として財政面・広域調整面の懸念が示された。採決は賛成全員。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-29",
+          "number": "意見書案第3号",
+          "title": "特別市の法制化に反対するとともに、国が法制化しないように必要な対応を行うことを求める意見書",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "神奈川県に対して特別市法制化に反対し、国が法制化しないよう必要な対応を行うことを求める。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+        },
+        {
+          "id": "2026-06-regular2-30",
+          "number": "議員派遣",
+          "title": "議員派遣について",
+          "result": "決定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "加藤直己",
+          "faction": "あしがらクラブ",
+          "kind": "一般質問",
+          "topic": "生活困窮者自立支援制度について（就労準備支援事業、家計改善支援事業、学習支援・居場所づくり事業）／福祉避難所との連携の強化について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "池田真一",
+          "faction": "あしがらクラブ",
+          "kind": "一般質問",
+          "topic": "南足柄市行政のDXについて（自治体情報システム標準化・共通化等、DXアドバイザー）／南足柄市最終処分場について（埋立て処理の進捗、漁網受入れ後の管理、埋立て完了後の管理）／分煙施設の整備について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "高木吉勝",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "人材育成基本方針と人事評価制度について（人材育成基本方針の改定、人事評価制度）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "中村有佐",
+          "faction": "共創の風",
+          "kind": "一般質問",
+          "topic": "旅費制度の見直しについて／駐車場等の利用に係る通勤手当の新設について／学校施設整備基金の新設について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "髙田明美",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "熱中症対策について／高齢者の安心・安全な移動や外出のための支援について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "高田三郎",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "公衆トイレの快適化について／本市の森林整備について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "臼井忠欣",
+          "faction": "公明党",
+          "kind": "一般質問",
+          "topic": "防災について（災害時の避難における安全の確保、防災力強化総合交付金）／運動公園を除く28か所の都市公園について（岩原公園再整備事業、今後の都市公園の整備事業）／狩川左岸遊歩道の修繕について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "岸本敦子",
+          "faction": "愛郷倶楽部",
+          "kind": "一般質問",
+          "topic": "学校施設の長寿命化計画に基づく改修等のロードマップの作成と財政見通しについて／市民協働による持続可能なイベント運営体制の構築について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "角野圭子",
+          "faction": "愛郷倶楽部",
+          "kind": "一般質問",
+          "topic": "可燃ごみステーションにおけるカン・ビン収集の運用状況について（収集開始後の効果検証、課題と今後の収集体制の方向性）／小中学校の校外学習等における教職員及び支援員の経費負担について／公共施設におけるデジタル技術を活用した点検の導入について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "加藤雅彦",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "新たな防災気象情報について／トイレカーの運用方法について／防災行政無線戸別受信機の設置の進捗状況について／荒廃農地対策について／本市におけるシティプロモーション活動について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "我妻秀明",
+          "faction": "公明党",
+          "kind": "一般質問",
+          "topic": "学校施設における樹木の安全管理について／高齢者の見守りについて（見守りのための取組、市営住宅における高齢者のための緊急時の設備）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "滝本妙子",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "矢倉岳のハイキングコースの道迷いの防止について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "綱島麻実",
+          "faction": "共創の風",
+          "kind": "一般質問",
+          "topic": "持続可能な南足柄市及び社会を支える職員雇用の在り方について（持続可能な行政運営を支える職員雇用の在り方、ジェンダー平等な社会を支える職員雇用の在り方）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        },
+        {
+          "member": "柏木實",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "矢倉沢往還を活用した観光の推進について／空家対策について／生活困窮者自立支援制度について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/208195/1-20260610113621.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第3回定例会",
+      "type": "定例会",
+      "startDate": "2026-09-04",
+      "endDate": "2026-10-01",
+      "status": "held",
+      "overview": "28日間の会期。市長提出議案25件と陳情了承に伴う意見書1件を審議。令和7年度決算9件を全て認定し、一般会計補正予算（第2号）や保育関係基準条例改正等を可決。非核三原則堅持の意見書は賛成8・反対6で可決された。",
+      "notes": "審議結果・議員別賛否・陳情審査結果は議会だより229号（令和8年12月1日発行）で確認。会議録は11月30日更新で公表済み。 質問は通告項目を掲載（一般質問、11人）。質問・答弁要旨は議会だよりPDFの抽出で正確に確認できなかったため省略しています。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "議案第43号",
+          "title": "南足柄市認可地縁団体印鑑条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成13・反対1",
+          "discussion": "議員別賛否で反対1人が確認できる。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "議案第44号",
+          "title": "南足柄市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び南足柄市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "議案第45号",
+          "title": "南足柄市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "議案第46号",
+          "title": "南足柄市家庭的保育事業等の設備及び運営に関する基準を定める条例及び南足柄市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "議案第47号",
+          "title": "南足柄市景観条例の一部を改正する条例について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "議案第48号",
+          "title": "令和8年度南足柄市一般会計補正予算（第2号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "財政調整基金積立金4億8,000万円、国県支出金返納金1億460万円、物価高騰対策（福祉・子育て関係施設等）等を計上。補正後の一般会計総額は215億2,199万4千円（議会だより229号）。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "議案第49号",
+          "title": "令和8年度南足柄市国民健康保険事業特別会計補正予算（第1号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "議案第50号",
+          "title": "令和8年度南足柄市訪問看護ステーション事業特別会計補正予算（第1号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "議案第51号",
+          "title": "令和8年度南足柄市介護保険事業特別会計補正予算（第2号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "議案第52号",
+          "title": "令和8年度南足柄市通所介護事業特別会計補正予算（第1号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "議案第53号",
+          "title": "令和8年度南足柄市後期高齢者医療事業特別会計補正予算（第1号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "議案第54号",
+          "title": "令和8年度南足柄市教育基金事業特別会計補正予算（第1号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "議案第55号",
+          "title": "令和8年度南足柄市水道事業会計補正予算（第2号）について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "議案第56号",
+          "title": "令和7年度南足柄市一般会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "収入済額223億984万3千円、支出済額212億3,753万3千円。歳入は前年度比9.3％増、歳出は8.9％増で、運動公園整備・小学校トイレ快適化・防災行政無線更新等の公共施設整備が増額理由と議会だよりに示された。",
+          "discussion": "決算特別委員会（9月4日・18日・24日・25日・28日審査、現地調査含む）は議案第56号から第64号までの9件全て認定すべきものと決定し、本会議でも全て認定された。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "議案第57号",
+          "title": "令和7年度南足柄市国民健康保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "議案第58号",
+          "title": "令和7年度南足柄市訪問看護ステーション事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "議案第59号",
+          "title": "令和7年度南足柄市介護保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "議案第60号",
+          "title": "令和7年度南足柄市通所介護事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "議案第61号",
+          "title": "令和7年度南足柄市後期高齢者医療事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-20",
+          "number": "議案第62号",
+          "title": "令和7年度南足柄市教育基金事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-21",
+          "number": "議案第63号",
+          "title": "令和7年度南足柄市水道事業会計決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成13・反対1",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-22",
+          "number": "議案第64号",
+          "title": "令和7年度南足柄市公共下水道事業会計決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-23",
+          "number": "議案第65号",
+          "title": "南足柄市教育委員会の委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-24",
+          "number": "議案第66号",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "決定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-25",
+          "number": "議案第67号",
+          "title": "令和8年度南足柄市体育センタープール棟既存空調設備更新工事の工事請負契約の締結について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-26",
+          "number": "報告第8号",
+          "title": "専決処分の報告について（保険による損害賠償及び50万円以下の和解）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-27",
+          "number": "報告第9号",
+          "title": "専決処分の報告について（保険による損害賠償及び50万円以下の和解）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-28",
+          "number": "報告第10号",
+          "title": "令和7年度決算に基づく健全化判断比率等について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-29",
+          "number": "議会報告第20号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-30",
+          "number": "議会報告第21号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-31",
+          "number": "議会報告第22号",
+          "title": "令和8年度（令和7年度分）教育委員会事務の点検・評価報告書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-32",
+          "number": "議会報告第23号",
+          "title": "議会運営委員会所管事項調査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-33",
+          "number": "議会報告第24号",
+          "title": "総務福祉常任委員会付託議案審査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-34",
+          "number": "議会報告第25号",
+          "title": "総務福祉常任委員会付託陳情審査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-35",
+          "number": "議会報告第26号",
+          "title": "都市教育常任委員会付託陳情審査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-36",
+          "number": "議会報告第27号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-37",
+          "number": "議会報告第28号",
+          "title": "決算特別委員会付託議案審査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        },
+        {
+          "id": "2026-09-regular3-38",
+          "number": "陳情第5号",
+          "title": "市有林における針葉樹を広葉樹へ植え替えることについての陳情",
+          "result": "趣旨了承",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-39",
+          "number": "陳情第6号",
+          "title": "非核三原則の堅持を求める陳情",
+          "result": "了承",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-40",
+          "number": "陳情第7号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "趣旨了承",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-41",
+          "number": "意見書案第4号",
+          "title": "非核三原則の堅持を求める意見書",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対6",
+          "summary": "陳情第6号の了承に伴い、非核三原則（持たず・作らず・持ち込ませず）の堅持を国に求める意見書。",
+          "discussion": "本年で最も賛否が分かれた案件で賛成8・反対6で可決。意見書文面は被爆国としての核兵器廃絶と非核三原則の国是としての位置付けを根拠に挙げている。反対側の討論詳細は今回確認範囲では特定できなかった。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+        },
+        {
+          "id": "2026-09-regular3-42",
+          "number": "議員派遣",
+          "title": "議員派遣について",
+          "result": "決定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "高木吉勝",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "自治会の防災力の強化と活性化について（令和6年能登半島地震及び令和8年熊本地震の教訓を踏まえた自治会の防災力の強化、地区防災計画）／デジタル時代における子供の健全な成長と学びの環境づくりについて（児童生徒のインターネット等の利用の実態把握と課題、デジタル・シティズンシップ教育の取組）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "中村有佐",
+          "faction": "共創の風",
+          "kind": "一般質問",
+          "topic": "カスタマーハラスメントから職員を守る体制の整備について（外線電話への通話録音機能導入、勤務時間外の電話対応、窓口等への録画機能付き防犯カメラ設置、閉庁時間後の窓口対応）／組織風土改革を目的としたコンサルタントの活用について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "池田真一",
+          "faction": "あしがらクラブ",
+          "kind": "一般質問",
+          "topic": "公共交通と移動手段の維持・確保について（重点事業の令和8年度の進捗、公共交通不便地域を解消するための今後の事業方針）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "高田三郎",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "水道施設について／要支援・要介護認定について／クビアカツヤカミキリによる樹木への被害状況及び対策について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "加藤雅彦",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "大規模災害への対応について（指定避難所の安全性の確認、ボランティアの受入れ、り災証明、自治会指定井戸の管理、防災ハザードマップの見直し、熊本県熊本市への応援職員の派遣）／アンコンシャス・バイアスへの対応について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "岸本敦子",
+          "faction": "愛郷倶楽部",
+          "kind": "一般質問",
+          "topic": "職員が働きやすい職場環境づくりについて／クビアカツヤカミキリによる樹木への被害と今後の対策について／こどもの居場所づくりについて",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "角野圭子",
+          "faction": "愛郷倶楽部",
+          "kind": "一般質問",
+          "topic": "災害時における小中学校の避難経路等の現状と安全確保について（避難経路の確保、避難経路及び避難器具の状況）／給水スポットの設置について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "髙田明美",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "包括施設管理業務委託の導入について／古着のリユースについて／案内ロボットを市役所に導入することについて",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "綱島麻実",
+          "faction": "共創の風",
+          "kind": "一般質問",
+          "topic": "ブックスタート事業及びセカンドブック事業の充実について（「体験」の提供、対象者の多様性に配慮した取組）／外国につながりのある児童・生徒等への教育支援体制の充実について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "柏木實",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "防災減災対策について（災害廃棄物の処理体制、大規模災害発生時における車中泊避難）／省エネ家電製品買替え補助金について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        },
+        {
+          "member": "我妻秀明",
+          "faction": "公明党",
+          "kind": "一般質問",
+          "topic": "大規模災害時における受援体制の構築について（地域防災計画等における人的・物的支援の受入れ、受援が必要な業務・受入れ窓口等、受援計画の策定）／ヤマビル被害の現状と対策について／学校体育館に設置した移動式エアコンの効果的な活用について（利用状況、今後のより効果的な暑さ対策）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210974/1-20260902084613.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+      ]
+    },
+    {
+      "id": "2026-11-regular4",
+      "name": "令和8年第4回定例会",
+      "type": "定例会",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-11",
+      "status": "held",
+      "overview": "11月30日初日、12月1・2日一般質問（11人）、12月7日総務福祉常任委員会、12月8日都市教育常任委員会、12月11日最終日という日程で開催。議員報酬・職員給与関係条例、市税条例、市営住宅条例、清掃工場解体工事変更契約、指定管理者指定2件、補正予算10件、委員会提出議案1件、陳情2件が提出された。",
+      "notes": "2026年12月15日確認時点で、提出案件一覧と常任委員会付託議案審査報告書（議会報告第33号・第35号、12月11日付）は公表済みだが、本会議採決結果を載せる議会だより（次号は令和9年3月1日発行予定）と会議録は未掲載のため、審議結果は未公表として扱う。委員会審査では議案第70・71・73・74・77号が原案可決すべきものと決定されている。 質問は通告項目を掲載（一般質問、11人）。質問・答弁要旨は議会だよりPDFの抽出で正確に確認できなかったため省略しています。",
+      "bills": [
+        {
+          "id": "2026-11-regular4-1",
+          "number": "議案第68号",
+          "title": "南足柄市議会議員の議員報酬及び費用弁償等に関する条例及び南足柄市特別職の職員の給与及び旅費に関する条例の一部を改正する条例について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-2",
+          "number": "議案第69号",
+          "title": "南足柄市職員の給与に関する条例等の一部を改正する条例について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-3",
+          "number": "議案第70号",
+          "title": "南足柄市市税条例の一部を改正する条例について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "summary": "寄附金税額控除対象の規定を改め、災害等を理由とする市民税等の減額・免除を市長の職権で行えるようにする改正。都市教育常任委員会（12月8日）は原案可決すべきものと決定。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-4",
+          "number": "議案第71号",
+          "title": "南足柄市営住宅条例の一部を改正する条例について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "summary": "市営住宅の入居資格を拡大し、入居要件として連帯保証人を求めないこととする改正。都市教育常任委員会は原案可決すべきものと決定。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-5",
+          "number": "議案第72号",
+          "title": "令和8年度南足柄市清掃工場解体工事の工事請負契約の変更契約の締結について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-6",
+          "number": "議案第73号",
+          "title": "南足柄市りんどう会館の指定管理者の指定について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "summary": "りんどう会館の指定管理者指定。総務福祉常任委員会（12月7日）は原案可決すべきものと決定。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-7",
+          "number": "議案第74号",
+          "title": "南足柄市営ヴェルミ立体駐車場の指定管理者の指定について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "summary": "市営ヴェルミ立体駐車場の指定管理者指定。都市教育常任委員会は原案可決すべきものと決定。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-8",
+          "number": "議案第75号",
+          "title": "市道の路線の廃止について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-9",
+          "number": "議案第76号",
+          "title": "令和8年度南足柄市一般会計補正予算（第3号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-10",
+          "number": "議案第77号",
+          "title": "令和8年度南足柄市一般会計補正予算（第4号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "summary": "地域交流アプリ導入等に係る債務負担行為を追加し、清掃工場管理事業・小学校管理事業等の経費を計上する補正。総務福祉常任委員会は原案可決すべきものと決定。",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-11",
+          "number": "議案第78号",
+          "title": "令和8年度南足柄市国民健康保険事業特別会計補正予算（第2号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-12",
+          "number": "議案第79号",
+          "title": "令和8年度南足柄市訪問看護ステーション事業特別会計補正予算（第2号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-13",
+          "number": "議案第80号",
+          "title": "令和8年度南足柄市介護保険事業特別会計補正予算（第3号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-14",
+          "number": "議案第81号",
+          "title": "令和8年度南足柄市通所介護事業特別会計補正予算（第2号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-15",
+          "number": "議案第82号",
+          "title": "令和8年度南足柄市後期高齢者医療事業特別会計補正予算（第2号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-16",
+          "number": "議案第83号",
+          "title": "令和8年度南足柄市教育基金事業特別会計補正予算（第2号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-17",
+          "number": "議案第84号",
+          "title": "令和8年度南足柄市水道事業会計補正予算（第3号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-18",
+          "number": "議案第85号",
+          "title": "令和8年度南足柄市公共下水道事業会計補正予算（第1号）について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-19",
+          "number": "委員会提出議案第3号",
+          "title": "南足柄市議会の個人情報の保護に関する条例の一部を改正する条例について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-20",
+          "number": "選挙",
+          "title": "南足柄市外二ケ町組合議会議員の選挙について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-21",
+          "number": "選挙",
+          "title": "南足柄市外四ケ市町組合議会議員の選挙について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-22",
+          "number": "陳情第8号",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-23",
+          "number": "陳情第9号",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-24",
+          "number": "議会報告第29号",
+          "title": "監査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-25",
+          "number": "議会報告第30号",
+          "title": "財政運営判断指標について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-26",
+          "number": "議会報告第31号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-27",
+          "number": "議会報告第32号",
+          "title": "例月現金出納検査結果に関する報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-28",
+          "number": "議会報告第33号",
+          "title": "総務福祉常任委員会付託議案審査報告書",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-29",
+          "number": "議会報告第34号",
+          "title": "総務福祉常任委員会所管事務調査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-30",
+          "number": "議会報告第35号",
+          "title": "都市教育常任委員会付託議案審査報告書",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-31",
+          "number": "議会報告第36号",
+          "title": "都市教育常任委員会付託陳情審査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-32",
+          "number": "議会報告第37号",
+          "title": "都市教育常任委員会所管事務調査報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        },
+        {
+          "id": "2026-11-regular4-33",
+          "number": "議員派遣",
+          "title": "議員派遣について",
+          "result": "採決結果は公表待ち",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "高木吉勝",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "観光振興による地域経済の活性化について／移住・定住促進に向けた関係人口の拡大について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "中村有佐",
+          "faction": "共創の風",
+          "kind": "一般質問",
+          "topic": "教職員の業務量管理・健康確保措置実施計画について／民間の専門家による伴走型支援を活用した学校の働き方改革について／学校への通話録音機能付き電話の導入について／小中学校に勤務する市費負担の会計年度任用職員の夏季休暇の取得期間の拡大について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "柏木實",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "加藤市政4期目の総括について／5選出馬の意向等について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "高田三郎",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "topic": "防災行政無線の戸別受信機について（新型の戸別受信機の普及、補助額の引上げ、現行の防災行政無線の運用）／金時見晴パーキングへのトイレの設置について／高齢者を終身にわたってサポートする取組について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "加藤雅彦",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "令和8年度南足柄市総合防災訓練の実施内容と成果について／民間のキッチンカー事業者との協定締結について／有害鳥獣捕獲後の処理について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "池田真一",
+          "faction": "あしがらクラブ",
+          "kind": "一般質問",
+          "topic": "市立幼稚園の今後について（令和4年当時に想定していた運営体制、アンケート調査、休園を継続する期間、休園を継続する決定に至った経緯、今後の運営体制の検討、休園中の利活用、南足柄幼稚園の運営上の課題等）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "角野圭子",
+          "faction": "愛郷倶楽部",
+          "kind": "一般質問",
+          "topic": "富士山の噴火に伴う降灰時の市民生活の維持について（降灰時における上水道機能の維持、道路管理者の対応、火山灰の回収方法等の検討状況）／ヘルプマーク・ヘルプカードの周知と活用について／市の不正アクセス事案への対応について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "岸本敦子",
+          "faction": "愛郷倶楽部",
+          "kind": "一般質問",
+          "topic": "子供の意見を市政や学校運営にいかす取組について（（仮称）こどもの権利条例の制定に向けた子供への意見聴取、第六次総合計画後期基本計画の策定における子供の参画の拡充、学校生活や学校運営への児童生徒の参画の推進）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "髙田明美",
+          "faction": "あしがら山河",
+          "kind": "一般質問",
+          "topic": "「足柄山の金太郎」の知名度の向上について／休園中の市立幼稚園の利活用について／部活動の地域展開の現状と今後の展開について",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "臼井忠欣",
+          "faction": "公明党",
+          "kind": "一般質問",
+          "topic": "防災力強化総合交付金の活用について／感震ブレーカーの普及について／総合グラウンドのリニューアルについて",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        },
+        {
+          "member": "綱島麻実",
+          "faction": "共創の風",
+          "kind": "一般質問",
+          "topic": "南足柄市立学校の通級指導教室の充実について（新設する中学校の通級指導教室、小学校の通級指導教室）／子供を性暴力から守る取組について（事業者等による防止体制の構築、子供自身が自分を守り他者を尊重する力を育む取組）",
+          "sourceUrl": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/213915/1-20261119150214.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+      ]
+    },
+    {
+      "id": "2027-02-regular1",
+      "name": "令和9年第1回定例会",
+      "type": "定例会",
+      "startDate": "2027-02-17",
+      "endDate": "2027-03-24",
+      "status": "upcoming",
+      "overview": "開催予定としてのみ触れています。資料は入れていません。",
+      "notes": "令和9年1月～3月の議会予定として公表。2月17日初日、3月24日最終日。資料は入れない。",
+      "bills": [],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.minamiashigara.kanagawa.jp/gikai/saisinzyouhou/p09362.html"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "name": "高木吉勝",
+      "faction": "無会派",
+      "note": "都市教育常任委員会副委員長"
+    },
+    {
+      "name": "柏木實",
+      "faction": "あしがら山河",
+      "note": "議会運営委員会委員長、総務福祉常任委員"
+    },
+    {
+      "name": "角野圭子",
+      "faction": "愛郷倶楽部",
+      "note": "都市教育常任委員会委員長、議会運営委員、愛郷倶楽部経理責任者"
+    },
+    {
+      "name": "岸本敦子",
+      "faction": "愛郷倶楽部",
+      "note": "総務福祉常任委員会副委員長、愛郷倶楽部代表"
+    },
+    {
+      "name": "髙田明美",
+      "faction": "あしがら山河",
+      "note": "都市教育常任委員、あしがら山河経理責任者"
+    },
+    {
+      "name": "加藤雅彦",
+      "faction": "あしがら山河",
+      "note": "都市教育常任委員、議会運営委員、あしがら山河代表"
+    },
+    {
+      "name": "加藤直己",
+      "faction": "あしがらクラブ",
+      "role": "副議長",
+      "note": "総務福祉常任委員、あしがらクラブ経理責任者"
+    },
+    {
+      "name": "池田真一",
+      "faction": "あしがらクラブ",
+      "note": "都市教育常任委員、議会運営委員、監査委員（令和8年6月12日〜）、あしがらクラブ代表"
+    },
+    {
+      "name": "臼井忠欣",
+      "faction": "公明党",
+      "note": "議会運営委員会副委員長、総務福祉常任委員、公明党代表"
+    },
+    {
+      "name": "我妻秀明",
+      "faction": "公明党",
+      "note": "都市教育常任委員、公明党経理責任者"
+    },
+    {
+      "name": "高田三郎",
+      "faction": "無会派",
+      "note": "総務福祉常任委員"
+    },
+    {
+      "name": "中村有佐",
+      "faction": "共創の風",
+      "note": "総務福祉常任委員会委員長、議会運営委員、共創の風経理責任者"
+    },
+    {
+      "name": "綱島麻実",
+      "faction": "共創の風",
+      "note": "総務福祉常任委員、議会運営委員、共創の風代表"
+    },
+    {
+      "name": "加藤洋一",
+      "faction": "共創の風",
+      "role": "議長",
+      "note": "都市教育常任委員"
+    },
+    {
+      "name": "滝本妙子",
+      "faction": "無会派",
+      "note": "総務福祉常任委員"
+    }
+  ],
+  "memberNote": "定数16人・現員15人・欠員1人（議席12番が空席）。任期は令和5年4月30日〜令和9年4月29日（4年）。欠員は、12番だった和田洋一議員が令和6年10月に逝去したことによるもの（公式の議長交際費に令和6年10月24日「和田洋一（市議会議員）葬儀香料」、市長動向に同年11月29日「故和田洋一議員追悼式」の記載。逝去日そのものは公式ページで確認できなかった）。会派構成・役職は令和8年5月14日〜の市議会構成表による。議長は令和7年5月14日から、副議長は令和8年5月14日から（副議長は1年ごとの交代とみられるが、令和8年の任期の明記は構成表にない）。",
+  "sources": [
+    {
+      "label": "提出案件一覧（令和8年全会期）",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/"
+    },
+    {
+      "label": "令和8年第1回定例会提出案件",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09054.html"
+    },
+    {
+      "label": "令和8年第1回臨時会提出案件",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09138.html"
+    },
+    {
+      "label": "令和8年第2回定例会提出案件",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09207.html"
+    },
+    {
+      "label": "令和8年第3回定例会提出案件",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09320.html"
+    },
+    {
+      "label": "令和8年第4回定例会提出案件",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/gikai/old/teisyutu_anken/p09419.html"
+    },
+    {
+      "label": "みなみあしがら議会だより227号（令和8年6月1日）",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/207696/1-20260528090655.pdf"
+    },
+    {
+      "label": "みなみあしがら議会だより228号（令和8年9月1日）",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/210792/1-20260827110643.pdf"
+    },
+    {
+      "label": "みなみあしがら議会だより229号（令和8年12月1日）",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214159/1-20261125113854.pdf"
+    },
+    {
+      "label": "令和8年11月～12月の議会予定",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/gikai/saisinzyouhou/p09255.html"
+    },
+    {
+      "label": "令和9年1月～3月の議会予定",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/gikai/saisinzyouhou/p09362.html"
+    },
+    {
+      "label": "令和8年度当初予算の概要",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/205425/1-20260330114515.pdf"
+    },
+    {
+      "label": "議会報告第33号 総務福祉常任委員会付託議案審査報告書",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214845/1-20261210113742.pdf"
+    },
+    {
+      "label": "議会報告第35号 都市教育常任委員会付託議案審査報告書",
+      "url": "https://www.city.minamiashigara.kanagawa.jp/global-image/units/214847/1-20261210113844.pdf"
+    }
+  ]
+}
